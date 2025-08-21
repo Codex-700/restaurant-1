@@ -38,7 +38,7 @@ body {
     animation-duration: 2s;
 }
 
-/* @keyframes  expand-fade-in {
+@keyframes  expand-fade-in {
     from {
         opacity: 0;
         transform: scale(0.5);
@@ -48,7 +48,7 @@ body {
         transform: scale(1);
     }
 
-} */
+}
 
 
 .head-title span {
